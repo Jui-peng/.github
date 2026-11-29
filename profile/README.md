@@ -5,7 +5,7 @@
 An engineering space for **Pragma**. Projects are organized by purpose and remain
 in separate repositories, with their own versions and maintenance responsibilities.
 
-[Watch the Pragma public site tour](https://youtu.be/LuuApQDIBAs). Follow a visitor from the community homepage to a research case in the gallery and its related garden page.
+[Watch the Pragma public site tour](https://youtu.be/zDE2Fpnpqgo). Follow a visitor from the community homepage to a research case in the gallery and its related garden page.
 
 | Area | Focus |
 | --- | --- |
@@ -26,7 +26,7 @@ Research methods and academic tools are maintained on
 **Jui-peng 是 Pragma 的工程空間。** 依用途整理專案，各專案保有獨立倉庫、
 版本與維護責任。
 
-[觀看 Pragma 公開網站導覽](https://youtu.be/LuuApQDIBAs)。從社群首頁進入案例展示，沿著一個研究案例找到對應的花園頁面。
+[觀看 Pragma 公開網站導覽](https://youtu.be/zDE2Fpnpqgo)。從社群首頁進入案例展示，沿著一個研究案例找到對應的花園頁面。
 
 | 類別 | 工作內容 |
 | --- | --- |
